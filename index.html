@@ -1,0 +1,128 @@
+<html lang="en">
+
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      background: rgb(238, 231, 108);
+      color: rgb(0, 0, 0);
+      margin-top: 0;
+      font-family: "Oswald", sans-serif;
+      max-width: 450px;
+      margin: 0 auto;
+      justify-content: center;
+    }
+
+    #content {
+      min-height: 100vh;
+      background: white;
+      color: black;
+      padding-bottom: 3em;
+    }
+
+    h1 {
+      font-size: 50px;
+      text-align: center;
+    }
+
+    .nav {
+      font-size: 45px;
+      display: flex;
+      background: #f9f4cc;
+      gap: 10px;
+      padding: 15px;
+      text-transform: capitalize;
+    }
+
+
+    .centered {
+      display: flex;
+      justify-content: center;
+    }
+
+    img {
+      max-width: 80%;
+      border-radius: 50px;
+    }
+
+    p {
+      margin-top: 25px;
+    }
+
+    .navItem:hover .navSubItems {
+      display: block;
+    }
+
+    .gutters {
+      margin: 0 20px;
+    }
+
+    .navSubItems {
+      display: none;
+      position: absolute;
+      background: #f9f4cc;
+      margin-left: -35px;
+      font-size: 25px;
+    }
+
+    .navSubItems a {
+      display: block;
+      margin-top: 15px;
+      padding: 10px 30px 10px 30px;
+      color: black;;
+    }
+
+    .navSubItems a:hover {
+      background: #fde956;
+    }
+
+    @media screen and (max-width: 600px) {
+      body {
+        margin-left: 2em;
+        margin-right: 2em;
+      }
+    }
+  </style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <div id="content">
+    <div class="nav">
+      <div class="navItem">
+        <a href="./index.html">
+          🏠
+        </a>
+      </div>
+      <div class="navItem">
+        cats
+        <div class="navSubItems">
+          <a href="./cricket.html">
+            cricket
+          </a>
+          <a href="./poppy.html">
+            poppy
+          </a>
+          <a href="./trixie.html">
+            trixie
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="gutters">
+      <h1>Cats of my Neighbourhood</h1>
+
+      <div class="centered">
+        <img src="Cricket.jpg" alt="Italian Trulli">
+      </div>
+
+      <p>
+        todo: Quin is going to write a blurb about what this site is about.
+      </p>
+    </div>
+  </div>
+</body>
+</html>
