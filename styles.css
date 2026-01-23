@@ -1,0 +1,104 @@
+body {
+  background: rgb(238, 231, 108);
+  color: rgb(0, 0, 0);
+  margin-top: 0;
+  font-family: "Oswald", sans-serif;
+  max-width: 450px;
+  margin: 0 auto;
+  justify-content: center;
+}
+
+#content {
+  min-height: 100vh;
+  background: white;
+  color: black;
+  padding-bottom: 3em;
+}
+
+h1 {
+  font-size: 50px;
+  text-align: center;
+}
+
+.nav {
+  font-size: 45px;
+  display: flex;
+  background: #f9f4cc;
+  gap: 10px;
+  padding: 15px;
+  text-transform: capitalize;
+}
+
+
+.centered {
+  display: flex;
+  justify-content: center;
+}
+
+img {
+  max-width: 80%;
+  border-radius: 50px;
+}
+
+p {
+  margin-top: 25px;
+}
+
+.navItem:hover .navSubItems {
+  display: block;
+}
+
+.gutters {
+  margin: 0 20px;
+}
+
+.menu {
+  position: absolute;
+  background: #f9f4cc;
+  font-size: 20px;
+  top: 90px;
+  margin-left: 55px;
+}
+
+.menu ul {
+  padding: 0;
+}
+
+.menu li {
+  list-style: none;
+}
+
+.menu a {
+  padding: 10px 30px;
+  color: black;
+  display: block;
+}
+
+.menu a:hover {
+  background: white;
+}
+
+.menu-btn {
+  display: none;
+}
+
+.menu-icon {
+  cursor: pointer;
+  display: block;
+  padding: 10px 20px;
+}
+
+.menu {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.5s ease-out;
+}
+
+.menu-btn:checked~.menu,
+.menu-btn:hover~.menu {
+  max-height: 300px;
+}
+
+.menu:hover {
+  max-height: 300px;
+}
