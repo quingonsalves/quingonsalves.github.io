@@ -9,6 +9,10 @@ const MenuItems = [{
   {
     name: "cricket",
     path: "cricket.html"
+  },
+  {
+    name: "trixie",
+    path: "trixie.html"
   }
 ];
 
